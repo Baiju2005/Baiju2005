@@ -88,21 +88,41 @@ Building Scalable Applications • Automating Deployments • Managing Cloud Inf
 - Production Infrastructure Management
 - Application Performance Optimization
 
----
 
-## 📚 Currently Exploring
+## 🚀 Currently Exploring
 
-[![Learning](https://skillicons.dev/icons?i=redis,kubernetes,terraform,prometheus,grafana&theme=dark)](https://skillicons.dev)
+### DevOps & Cloud Engineering
 
-- Advanced JavaScript & Node.js Internals
+[![DevOps](https://skillicons.dev/icons?i=kubernetes,terraform,prometheus,grafana,redis&theme=dark)](https://skillicons.dev)
+
+- Kubernetes & Container Orchestration
+- Infrastructure as Code (Terraform)
+- Monitoring & Observability
 - Redis & Distributed Caching
 - System Design & Distributed Systems
-- Kubernetes & Container Orchestration
-- Infrastructure as Code with Terraform
-- Monitoring & Observability
-- LLM APIs, AI Agents, RAG & MCP
 
----
+### 🤖 AI Engineering & Intelligent Systems
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+
+- Large Language Models (LLMs) & API Integration
+- AI Agents & Agentic Workflows
+- Retrieval-Augmented Generation (RAG)
+- Function Calling & Tool Integration
+- LangChain & LangGraph
+- Vector Databases & Embeddings
+- Semantic Search
+- Prompt Engineering
+- AI Agent Memory & Context Management
+- Model Context Protocol (MCP)
+- Multi-Agent Systems
+- AI-Powered Application Development
+- Production Deployment of AI Applications
 
 ## 📊 GitHub Statistics
 
