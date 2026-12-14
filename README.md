@@ -146,7 +146,7 @@ Building Scalable Applications • Automating Deployments • Managing Cloud Inf
 ---
 
 <p align="center">
-  <b>Build. Deploy. Automate. Scale.</b>
+  <b>Build. Deploy. Automate. Scale..</b>
 </p>
 
 <p align="center">
