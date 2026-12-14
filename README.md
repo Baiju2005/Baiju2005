@@ -11,6 +11,7 @@ Building Scalable Applications • Automating Deployments • Managing Cloud Inf
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Baiju2005&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AditiSuchi&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
