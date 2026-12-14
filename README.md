@@ -1,48 +1,145 @@
- <h1 align="center">Hi 👋, I'm Baiju Kumar Yadav</h1>
 
-- 💻 Software Engineer
-- 📫 How to reach me: yadavbaiju2005@gmail.com
-  
-### Connect with me:
-<div id="badges">
-  <a href="https://github.com/Baiju2005">
-    <img src="https://img.shields.io/badge/Github-white?style=for-the-badge&logo=Github&logoColor=black" alt="Github Badge"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
- 
-   <a href="https://www.instagram.com/_vikash__yadav_143/">
-    <img src="https://img.shields.io/badge/Instagram-purple?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
+<h1 align="center">Hi 👋, I'm Baiju Kumar Yadav</h1>
 
- <a> 
- <a href="https://www.linkedin.com/in/baiju-yadav-4882b81aa/">
-    <img src="https://img.shields.io/badge/Linkedin-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Instagram Badge"/>
-  </a>
-  
- </a>
-</div>
+<h3 align="center">
+Full Stack Software Engineer | DevOps & Cloud Enthusiast
+</h3>
 
-### Languages and Tools:
-[![My Skills](https://skillicons.dev/icons?i=go,python,javascript,mysql,html,css,react,nextjs,tailwind,nodejs,express,mongodb,github,azure,git,linux,postman)](https://skillicons.dev)
-
-
-<p style="background-color: #242938; padding: 10px; display: inline-block; border-radius: 5px;">
-  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy Logo" width="50" height="50" style="background-color: white; padding: 5px; border-radius: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas Logo" width="50" height="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure Cloud Logo" width="50" height="50"/> -->
-  <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib Logo" width="50" height="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow Logo" width="50" height="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI Logo" width="50" height="50"/> -->
+<p align="center">
+Building Scalable Applications • Automating Deployments • Managing Cloud Infrastructure
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Baiju2005&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
+---
 
+## 👨‍💻 About Me
 
+- 💻 Full Stack Software Engineer with hands-on industry experience.
+- 🚀 Building scalable, secure and production-ready web applications.
+- 🐧 Experienced in Linux server administration and management.
+- ☁️ Working with AWS, VPS and cloud infrastructure.
+- ⚙️ Automating application deployments using Docker and CI/CD pipelines.
+- 🛠️ Experienced in REST APIs, database architecture and backend development.
+- 🌱 Currently exploring Redis, System Design, Kubernetes and AI Engineering.
+- 🤖 Interested in building intelligent applications and AI-powered agents.
+- 📫 Reach me at **yadavbaiju2005@gmail.com**
 
-<br>
+---
 
+## 🛠️ Technical Skills
 
-Thank you for visiting my profile! 😊
-⭐️ From [Baiju2005](https://github.com/Baiju2005)
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=js,python,go,bash&theme=dark)](https://skillicons.dev)
+
+### Frontend Development
+
+[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind&theme=dark)](https://skillicons.dev)
+
+### Backend Development
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,nextjs,sequelize,postman&theme=dark)](https://skillicons.dev)
+
+### Database & Caching
+
+[![Database](https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=dark)](https://skillicons.dev)
+
+### DevOps & Cloud Infrastructure
+
+[![DevOps](https://skillicons.dev/icons?i=aws,azure,docker,nginx,githubactions,linux,ubuntu,bash&theme=dark)](https://skillicons.dev)
+
+### Version Control & Development Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark)](https://skillicons.dev)
+
+---
+
+## ⚙️ DevOps & Infrastructure Experience
+
+- Linux Server Administration & Management
+- AWS EC2 & RDS Configuration
+- VPS Provisioning & Application Hosting
+- Docker & Docker Compose
+- CI/CD Pipelines with GitHub Actions
+- Nginx Reverse Proxy Configuration
+- Domain Mapping & DNS Configuration
+- SSL/TLS Certificate Management
+- Node.js Process Management with PM2
+- SSH Authentication & Server Access Management
+- Database Backup & Restoration
+- Server Monitoring & Log Analysis
+- Production Deployment & Troubleshooting
+
+---
+
+## 💡 Core Engineering Skills
+
+- Full Stack Application Development
+- RESTful API Design & Development
+- Backend Architecture
+- Database Design & Optimization
+- Authentication & Authorization
+- Role-Based Access Control (RBAC)
+- Application Security
+- Server-Side Rendering & SEO
+- Production Infrastructure Management
+- Application Performance Optimization
+
+---
+
+## 📚 Currently Exploring
+
+[![Learning](https://skillicons.dev/icons?i=redis,kubernetes,terraform,prometheus,grafana&theme=dark)](https://skillicons.dev)
+
+- Advanced JavaScript & Node.js Internals
+- Redis & Distributed Caching
+- System Design & Distributed Systems
+- Kubernetes & Container Orchestration
+- Infrastructure as Code with Terraform
+- Monitoring & Observability
+- LLM APIs, AI Agents, RAG & MCP
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Baiju2005&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baiju2005&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Baiju2005&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Baiju2005">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/baiju-yadav-4882b81aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:yadavbaiju2005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.instagram.com/_vikash__yadav_143/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Build. Deploy. Automate. Scale.</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>
