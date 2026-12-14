@@ -33,7 +33,7 @@ Building Scalable Applications • Automating Deployments • Managing Cloud Inf
 
 ### Programming Languages
 
-[![Languages](https://skillicons.dev/icons?i=js,python,go,bash&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=js,python,typescript,go,bash&theme=dark)](https://skillicons.dev)
 
 ### Frontend Development
 
